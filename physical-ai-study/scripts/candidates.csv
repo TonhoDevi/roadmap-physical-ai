@@ -1,0 +1,172 @@
+id,key,chapter,source,first_author,year,title
+1,brohan2023rt2,5,arxiv,Brohan,2023,RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control
+2,kim2024openvla,5,arxiv,Kim,2024,OpenVLA: An Open-Source Vision-Language-Action Model
+3,black2024pi0,5,arxiv,Black,2024,pi0: A Vision-Language-Action Flow Model for General Robot Control
+4,oxe2023,5,arxiv,,2023,Open X-Embodiment: Robotic Learning Datasets and RT-X Models
+5,nvidia2025cosmos,4,arxiv,,2025,Cosmos World Foundation Model Platform for Physical AI
+6,ha2018worldmodels,4,arxiv,Ha,2018,World Models
+7,tobin2017dr,8,arxiv,Tobin,2017,Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World
+8,nist2023airmf,10,manual,Tabassi,2023,Artificial Intelligence Risk Management Framework (AI RMF 1.0)
+9,sutton2018rl,2,manual,Sutton,2018,Reinforcement Learning: An Introduction
+10,kaelbling1998pomdp,2,crossref,Kaelbling,1998,Planning and acting in partially observable stochastic domains
+11,thrun2005probabilistic,2,manual,Thrun,2005,Probabilistic Robotics
+12,brooks1991intelligence,2,crossref,Brooks,1991,Intelligence without representation
+13,pfeifer2006body,2,manual,Pfeifer,2006,How the Body Shapes the Way We Think
+14,lee2008cps,2,crossref,Lee,2008,Cyber Physical Systems: Design Challenges
+15,duan2022embodied,2,arxiv,Duan,2022,A Survey of Embodied AI: From Simulators to Research Tasks
+16,firoozi2023fm,2,arxiv,Firoozi,2023,Foundation Models in Robotics: Applications Challenges and the Future
+17,nilsson1984shakey,2,manual,Nilsson,1984,Shakey the Robot
+18,wiener1948cybernetics,2,manual,Wiener,1948,Cybernetics: Or Control and Communication in the Animal and the Machine
+19,ifr_worldrobotics,2,manual,IFR,2025,World Robotics
+20,kalman1960,3,crossref,Kalman,1960,A New Approach to Linear Filtering and Prediction Problems
+21,julier2004ukf,3,crossref,Julier,2004,Unscented Filtering and Nonlinear Estimation
+22,hartley2004mvg,3,manual,Hartley,2004,Multiple View Geometry in Computer Vision
+23,zhang2000calib,3,crossref,Zhang,2000,A flexible new technique for camera calibration
+24,cadena2016slam,3,arxiv,Cadena,2016,Past Present and Future of Simultaneous Localization And Mapping: Towards the Robust-Perception Age
+25,campos2021orbslam3,3,arxiv,Campos,2021,ORB-SLAM3: An Accurate Open-Source Library for Visual Visual-Inertial and Multi-Map SLAM
+26,forster2017preint,3,arxiv,Forster,2017,On-Manifold Preintegration for Real-Time Visual-Inertial Odometry
+27,liu2023bevfusion,3,arxiv,Liu,2022,BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird's-Eye View Representation
+28,li2022bevformer,3,arxiv,Li,2022,BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers
+29,radford2021clip,3,arxiv,Radford,2021,Learning Transferable Visual Models From Natural Language Supervision
+30,zhai2023siglip,3,arxiv,Zhai,2023,Sigmoid Loss for Language Image Pre-Training
+31,oquab2023dinov2,3,arxiv,Oquab,2023,DINOv2: Learning Robust Visual Features without Supervision
+32,kirillov2023sam,3,arxiv,Kirillov,2023,Segment Anything
+33,ravi2024sam2,3,arxiv,Ravi,2024,SAM 2: Segment Anything in Images and Videos
+34,mildenhall2020nerf,3,arxiv,Mildenhall,2020,NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
+35,kerbl20233dgs,3,arxiv,Kerbl,2023,3D Gaussian Splatting for Real-Time Radiance Field Rendering
+36,guo2017calibration,3,arxiv,Guo,2017,On Calibration of Modern Neural Networks
+37,hendrycks2017ood,3,arxiv,Hendrycks,2016,A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks
+38,ristani2016mtmc,3,arxiv,Ristani,2016,Performance Measures and a Data Set for Multi-Target Multi-Camera Tracking
+39,ye2021reid,3,arxiv,Ye,2020,Deep Learning for Person Re-identification: A Survey and Outlook
+40,hafner2019planet,4,arxiv,Hafner,2018,Learning Latent Dynamics for Planning from Pixels
+41,hafner2020dreamer,4,arxiv,Hafner,2019,Dream to Control: Learning Behaviors by Latent Imagination
+42,hafner2023dreamerv3,4,arxiv,Hafner,2023,Mastering Diverse Domains through World Models
+43,lecun2022path,4,manual,LeCun,2022,A Path Towards Autonomous Machine Intelligence
+44,bardes2024vjepa,4,arxiv,Bardes,2024,Revisiting Feature Prediction for Learning Visual Representations from Video
+45,assran2025vjepa2,4,arxiv,Assran,2025,V-JEPA 2: Self-Supervised Video Models Enable Understanding Prediction and Planning
+46,bruce2024genie,4,arxiv,Bruce,2024,Genie: Generative Interactive Environments
+47,deepmind2025genie3,4,manual,Google DeepMind,2025,Genie 3: A new frontier for world models
+48,ho2022vdm,4,arxiv,Ho,2022,Video Diffusion Models
+49,brooks2024sora,4,manual,Brooks,2024,Video generation models as world simulators
+50,kang2024physlaw,4,arxiv,Kang,2024,How Far is Video Generation from World Model: A Physical Law Perspective
+51,motamed2025physicsiq,4,arxiv,Motamed,2025,Do generative video models understand physical principles?
+52,alahi2016sociallstm,4,crossref,Alahi,2016,Social LSTM: Human Trajectory Prediction in Crowded Spaces
+53,salzmann2020trajectron,4,arxiv,Salzmann,2020,Trajectron++: Dynamically-Feasible Trajectory Forecasting With Heterogeneous Data
+54,hu2023uniad,4,arxiv,Hu,2022,Planning-oriented Autonomous Driving
+55,ahn2022saycan,5,arxiv,Ahn,2022,Do As I Can Not As I Say: Grounding Language in Robotic Affordances
+56,driess2023palme,5,arxiv,Driess,2023,PaLM-E: An Embodied Multimodal Language Model
+57,brohan2023rt1,5,arxiv,Brohan,2022,RT-1: Robotics Transformer for Real-World Control at Scale
+58,octo2024,5,arxiv,,2024,Octo: An Open-Source Generalist Robot Policy
+59,pi2025pi05,5,arxiv,,2025,pi0.5: a Vision-Language-Action Model with Open-World Generalization
+60,pertsch2025fast,5,arxiv,Pertsch,2025,FAST: Efficient Action Tokenization for Vision-Language-Action Models
+61,zhao2023act,5,arxiv,Zhao,2023,Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware
+62,chi2023diffusionpolicy,5,arxiv,Chi,2023,Diffusion Policy: Visuomotor Policy Learning via Action Diffusion
+63,ho2020ddpm,5,arxiv,Ho,2020,Denoising Diffusion Probabilistic Models
+64,lipman2023flow,5,arxiv,Lipman,2022,Flow Matching for Generative Modeling
+65,liu2023rectified,5,arxiv,Liu,2022,Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow
+66,gemini2025robotics,5,arxiv,,2025,Gemini Robotics: Bringing AI into the Physical World
+67,nvidia2025gr00t,5,arxiv,,2025,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots
+68,khazatsky2024droid,5,arxiv,Khazatsky,2024,DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset
+69,walke2023bridgev2,5,arxiv,Walke,2023,BridgeData V2: A Dataset for Robot Learning at Scale
+70,grauman2022ego4d,5,arxiv,Grauman,2021,Ego4D: Around the World in 3000 Hours of Egocentric Video
+71,damen2022epic100,5,arxiv,Damen,2020,Rescaling Egocentric Vision
+72,hu2022lora,5,arxiv,Hu,2021,LoRA: Low-Rank Adaptation of Large Language Models
+73,dettmers2023qlora,5,arxiv,Dettmers,2023,QLoRA: Efficient Finetuning of Quantized LLMs
+74,kim2025oft,5,arxiv,Kim,2025,Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success
+75,pomerleau1989alvinn,6,manual,Pomerleau,1989,ALVINN: An Autonomous Land Vehicle in a Neural Network
+76,ross2011dagger,6,arxiv,Ross,2010,A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning
+77,ng2000irl,6,manual,Ng,2000,Algorithms for Inverse Reinforcement Learning
+78,ho2016gail,6,arxiv,Ho,2016,Generative Adversarial Imitation Learning
+79,williams1992reinforce,6,crossref,Williams,1992,Simple statistical gradient-following algorithms for connectionist reinforcement learning
+80,sutton1999pg,6,manual,Sutton,1999,Policy Gradient Methods for Reinforcement Learning with Function Approximation
+81,schulman2017ppo,6,arxiv,Schulman,2017,Proximal Policy Optimization Algorithms
+82,schulman2016gae,6,arxiv,Schulman,2015,High-Dimensional Continuous Control Using Generalized Advantage Estimation
+83,haarnoja2018sac,6,arxiv,Haarnoja,2018,Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor
+84,levine2020offline,6,arxiv,Levine,2020,Offline Reinforcement Learning: Tutorial Review and Perspectives on Open Problems
+85,kumar2020cql,6,arxiv,Kumar,2020,Conservative Q-Learning for Offline Reinforcement Learning
+86,altman1999cmdp,6,manual,Altman,1999,Constrained Markov Decision Processes
+87,achiam2017cpo,6,arxiv,Achiam,2017,Constrained Policy Optimization
+88,ames2019cbf,6,arxiv,Ames,2019,Control Barrier Functions: Theory and Applications
+89,alshiekh2018shield,6,arxiv,Alshiekh,2017,Safe Reinforcement Learning via Shielding
+90,amodei2016concrete,6,arxiv,Amodei,2016,Concrete Problems in AI Safety
+91,lynch2017modern,7,manual,Lynch,2017,Modern Robotics: Mechanics Planning and Control
+92,siciliano2009robotics,7,manual,Siciliano,2009,Robotics: Modelling Planning and Control
+93,astrom2021feedback,7,manual,Astrom,2021,Feedback Systems: An Introduction for Scientists and Engineers
+94,rawlings2017mpc,7,manual,Rawlings,2017,Model Predictive Control: Theory Computation and Design
+95,hogan1985impedance,7,crossref,Hogan,1985,Impedance Control: An Approach to Manipulation: Part I-Theory
+96,lavalle2006planning,7,manual,LaValle,2006,Planning Algorithms
+97,karaman2011rrtstar,7,arxiv,Karaman,2011,Sampling-based Algorithms for Optimal Motion Planning
+98,macenski2022ros2,7,arxiv,Macenski,2022,Robot Operating System 2: Design Architecture and Uses In The Wild
+99,omg_dds,7,manual,OMG,2015,Data Distribution Service (DDS) Version 1.4
+100,sculley2015debt,7,manual,Sculley,2015,Hidden Technical Debt in Machine Learning Systems
+101,todorov2012mujoco,8,crossref,Todorov,2012,MuJoCo: A physics engine for model-based control
+102,makoviychuk2021isaacgym,8,arxiv,Makoviychuk,2021,Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning
+103,nvidia_isaaclab,8,arxiv,,2025,Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning
+104,koenig2004gazebo,8,crossref,Koenig,2004,Design and use paradigms for Gazebo an open-source multi-robot simulator
+105,coumans_pybullet,8,manual,Coumans,2016,PyBullet a Python module for physics simulation for games robotics and machine learning
+106,genesis2024,8,manual,Genesis Authors,2024,Genesis: A Generative and Universal Physics Engine for Robotics and Beyond
+107,tao2024maniskill3,8,arxiv,Tao,2024,ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI
+108,peng2018dynrand,8,arxiv,Peng,2017,Sim-to-Real Transfer of Robotic Control with Dynamics Randomization
+109,openai2019rubik,8,arxiv,OpenAI,2019,Solving Rubik's Cube with a Robot Hand
+110,kumar2021rma,8,arxiv,Kumar,2021,RMA: Rapid Motor Adaptation for Legged Robots
+111,zhao2020sim2realsurvey,8,arxiv,Zhao,2020,Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey
+112,grieves2017dt,8,crossref,Grieves,2017,Digital Twin: Mitigating Unpredictable Undesirable Emergent Behavior in Complex Systems
+113,tao2019dtindustry,8,crossref,Tao,2019,Digital Twin in Industry: State-of-the-Art
+114,iso23247,8,manual,ISO,2021,ISO 23247 Automation systems and integration - Digital twin framework for manufacturing
+115,aousd_openusd,8,manual,AOUSD,2025,OpenUSD
+116,fmi_standard,8,manual,Modelica Association,2022,Functional Mock-up Interface
+117,aarts2009ami,9,crossref,Aarts,2009,Ambient intelligence: a multimedia perspective
+118,cook2009ami,9,crossref,Cook,2009,Ambient intelligence: Technologies applications and opportunities
+119,maierhein2017sds,9,arxiv,Maier-Hein,2017,Surgical Data Science for Next-Generation Interventions
+120,padoy2019workflow,9,crossref,Padoy,2019,Machine and deep learning for workflow recognition during surgery
+121,gerkey2004mrta,9,crossref,Gerkey,2004,A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems
+122,korsah2013mrta,9,crossref,Korsah,2013,A comprehensive taxonomy for multi-robot task allocation
+123,kuhn1955hungarian,9,crossref,Kuhn,1955,The Hungarian method for the assignment problem
+124,kreps2011kafka,9,manual,Kreps,2011,Kafka: a Distributed Messaging System for Log Processing
+125,akidau2015dataflow,9,crossref,Akidau,2015,The Dataflow Model: A Practical Approach to Balancing Correctness Latency and Cost in Massive-Scale Unbounded Out-of-Order Data Processing
+126,iec62541_opcua,9,manual,IEC,2020,IEC 62541 OPC Unified Architecture
+127,oasis_mqtt5,9,manual,OASIS,2019,MQTT Version 5.0
+128,vda5050,9,manual,VDA,2025,VDA 5050 Interface for the communication between automated guided vehicles (AGV) and a master control
+129,hl7_fhir,9,manual,HL7,2023,FHIR
+130,wang2019har,9,arxiv,Wang,2017,Deep Learning for Sensor-based Activity Recognition: A Survey
+131,dwork2014dp,9,manual,Dwork,2014,The Algorithmic Foundations of Differential Privacy
+132,mcmahan2017fedavg,9,arxiv,McMahan,2016,Communication-Efficient Learning of Deep Networks from Decentralized Data
+133,wurman2008kiva,9,crossref,Wurman,2008,Coordinating Hundreds of Cooperative Autonomous Vehicles in Warehouses
+134,stern2019mapf,9,arxiv,Stern,2019,Multi-Agent Pathfinding: Definitions Variants and Benchmarks
+135,leveson2011safer,10,manual,Leveson,2011,Engineering a Safer World: Systems Thinking Applied to Safety
+136,kelly2004gsn,10,manual,Kelly,2004,The Goal Structuring Notation - A Safety Argument Notation
+137,sha2001simplex,10,crossref,Sha,2001,Using simplicity to control complexity
+138,iso10218,10,manual,ISO,2025,ISO 10218-1 Robotics - Safety requirements - Part 1: Industrial robots
+139,iso_ts15066,10,manual,ISO,2016,ISO/TS 15066 Robots and robotic devices - Collaborative robots
+140,iso13482,10,manual,ISO,2014,ISO 13482 Robots and robotic devices - Safety requirements for personal care robots
+141,iec61508,10,manual,IEC,2010,IEC 61508 Functional safety of electrical/electronic/programmable electronic safety-related systems
+142,iso26262,10,manual,ISO,2018,ISO 26262 Road vehicles - Functional safety
+143,iso21448,10,manual,ISO,2022,ISO 21448 Road vehicles - Safety of the intended functionality
+144,iec62443,10,manual,IEC,2018,IEC 62443 Security for industrial automation and control systems
+145,iso42001,10,manual,ISO,2023,ISO/IEC 42001 Information technology - Artificial intelligence - Management system
+146,eu2024aiact,10,manual,European Union,2024,Regulation (EU) 2024/1689 Artificial Intelligence Act
+147,eu2023machinery,10,manual,European Union,2023,Regulation (EU) 2023/1230 on machinery
+148,br2018lgpd,10,manual,Brasil,2018,Lei 13.709/2018 Lei Geral de Protecao de Dados Pessoais
+149,br2023pl2338,10,manual,Senado Federal,2023,Projeto de Lei 2338/2023
+150,shostack2014threat,10,manual,Shostack,2014,Threat Modeling: Designing for Security
+151,eykholt2018robust,10,arxiv,Eykholt,2017,Robust Physical-World Attacks on Deep Learning Models
+152,robey2024robopair,10,arxiv,Robey,2024,Jailbreaking LLM-Controlled Robots
+153,nist80082r3,10,manual,NIST,2023,SP 800-82 Rev. 3 Guide to Operational Technology (OT) Security
+154,liu2023libero,11,arxiv,Liu,2023,LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning
+155,mees2022calvin,11,arxiv,Mees,2021,CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+156,li2024simpler,11,arxiv,Li,2024,Evaluating Real-World Robot Manipulation Policies in Simulation
+157,yu2019metaworld,11,arxiv,Yu,2019,Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning
+158,james2020rlbench,11,arxiv,James,2019,RLBench: The Robot Learning Benchmark & Learning Environment
+159,li2022behavior1k,11,arxiv,Li,2024,BEHAVIOR-1K: A Human-Centered Embodied AI Benchmark with 1000 Everyday Activities and Realistic Simulation
+160,dendorfer2021motchallenge,11,arxiv,Dendorfer,2020,MOTChallenge: A Benchmark for Single-Camera Multiple Target Tracking
+161,agarwal2021precipice,11,arxiv,Agarwal,2021,Deep Reinforcement Learning at the Edge of the Statistical Precipice
+162,henderson2018matters,11,arxiv,Henderson,2017,Deep Reinforcement Learning that Matters
+163,wilson1927,11,crossref,Wilson,1927,Probable Inference the Law of Succession and Statistical Inference
+164,case_kion,12,manual,Accenture,2025,KION Accenture NVIDIA Mega warehouse digital twin
+165,case_schaeffler,12,manual,Schaeffler,2025,Schaeffler humanoid robots simulation Accenture NVIDIA
+166,case_belden,12,manual,Belden,2025,Belden Accenture NVIDIA virtual fence safety
+167,case_unilever,12,manual,Unilever,2025,Unilever India factory Global Lighthouse Network
+168,acemoglu2020robots,13,crossref,Acemoglu,2020,Robots and Jobs: Evidence from US Labor Markets
+169,brynjolfsson2018ml,13,crossref,Brynjolfsson,2018,What Can Machines Learn and What Does It Mean for Occupations and the Economy?
+170,reuters2023chatgpt,1,manual,Reuters,2023,ChatGPT sets record for fastest-growing user base - analyst note
+171,qi_gibson,1,manual,Quote Investigator,2012,The Future Has Arrived - It's Just Not Evenly Distributed Yet

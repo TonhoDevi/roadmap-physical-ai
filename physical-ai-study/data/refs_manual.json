@@ -1,0 +1,966 @@
+{
+  "nist2023airmf": {
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Elham Tabassi"
+    ],
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "edition_or_version": "1.0 (NIST AI 100-1)",
+    "year": 2023,
+    "publisher_or_venue": "National Institute of Standards and Technology, Gaithersburg, MD",
+    "identifier": "NIST AI 100-1; DOI 10.6028/NIST.AI.100-1",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "checked_on": "2026-11-21",
+    "notes": "\"Released on January 26, 2023\" (https://www.nist.gov/itl/ai-risk-management-framework). Citation shown at https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10: \"Tabassi, E. (2023), Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST Trustworthy and Responsible AI, National Institute of Standards and Technology, Gaithersburg, MD\". REVISION STATUS: the NIST AI RMF page states \"The AI RMF 1.0 is being revised as part of the White House AI Action Plan.\" Related items on the same page: NIST AI 600-1 Generative AI Profile (July 26, 2024); April 7, 2026 concept note for an AI RMF Profile on Trustworthy AI in Critical Infrastructure. No revised AI RMF version was seen as published."
+  },
+  "sutton2018rl": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Richard S. Sutton",
+      "Andrew G. Barto"
+    ],
+    "title": "Reinforcement Learning: An Introduction",
+    "edition_or_version": "2nd ed.",
+    "year": 2018,
+    "publisher_or_venue": "MIT Press",
+    "identifier": "ISBN 9780262039246",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "checked_on": "2026-11-21",
+    "notes": "MIT Press page (seen via search snippet; direct fetch returned 403): second edition, pub date Nov 13, 2018, ISBN 9780262039246."
+  },
+  "thrun2005probabilistic": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Sebastian Thrun",
+      "Wolfram Burgard",
+      "Dieter Fox"
+    ],
+    "title": "Probabilistic Robotics",
+    "edition_or_version": "1st ed.",
+    "year": 2005,
+    "publisher_or_venue": "MIT Press",
+    "identifier": "ISBN 9780262201629",
+    "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/",
+    "checked_on": "2026-11-21",
+    "notes": "MIT Press page (search snippet): pub date Aug 19, 2005, ISBN 9780262201629."
+  },
+  "pfeifer2006body": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Rolf Pfeifer",
+      "Josh Bongard"
+    ],
+    "title": "How the Body Shapes the Way We Think: A New View of Intelligence",
+    "edition_or_version": "1st ed.",
+    "year": 2006,
+    "publisher_or_venue": "MIT Press",
+    "identifier": "ISBN 9780262162395; DOI 10.7551/mitpress/3585.001.0001",
+    "url": "https://mitpress.mit.edu/9780262162395/how-the-body-shapes-the-way-we-think/",
+    "checked_on": "2026-11-21",
+    "notes": "MIT Press: pub date Oct 27, 2006. DISCREPANCY (minor): CSV title omits subtitle \"A New View of Intelligence\"."
+  },
+  "nilsson1984shakey": {
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Nils J. Nilsson (Ed.)"
+    ],
+    "title": "Shakey the Robot",
+    "edition_or_version": "Technical Note 323",
+    "year": 1984,
+    "publisher_or_venue": "SRI International, Artificial Intelligence Center, Menlo Park, CA",
+    "identifier": "SRI AI Center Technical Note 323",
+    "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/a/a1/Ref-01_AICTechNote323.pdf",
+    "checked_on": "2026-11-21",
+    "notes": "Cover page of the PDF (150 pp.; copy hosted by IEEE ETHW): \"SRI International / SHAKEY THE ROBOT / Technical Note 323 / April 1984 / Edited by: Nils J. Nilsson, Director, Artificial Intelligence Center\", 333 Ravenswood Ave., Menlo Park, CA 94025. DISCREPANCY (minor): Nilsson is the EDITOR -> cite as \"N. J. Nilsson, Ed.\". A Stanford-hosted copy (robotics.stanford.edu/~nilsson/OnlinePubs-Nils/shakey-the-robot.pdf) appeared in search but returned 404."
+  },
+  "wiener1948cybernetics": {
+    "status": "needs-check",
+    "type": "book",
+    "authors": [
+      "Norbert Wiener"
+    ],
+    "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+    "edition_or_version": "1st ed. 1948 (2nd ed. 1961; MIT Press reissue 2019)",
+    "year": 1948,
+    "publisher_or_venue": "1948 publisher NOT confirmed on an authoritative page",
+    "identifier": "Reissue: ISBN 9780262355902; DOI 10.7551/mitpress/11810.001.0001",
+    "url": "https://doi.org/10.7551/mitpress/11810.001.0001",
+    "checked_on": "2026-11-21",
+    "notes": "MIT Press 2019 reissue (open access) states the book was \"first published in 1948\" (DOI 10.7551/mitpress/11810.001.0001, ISBN 9780262355902). The 2nd ed. (1961) has Crossref DOI 10.1037/13140-000. The 1948 publisher(s) (Hermann & Cie, Paris / The Technology Press, Cambridge MA / John Wiley & Sons, New York) were seen ONLY on antiquarian bookseller listings (abebooks/zvab), not authoritative. Either confirm via a library catalogue or cite the 2019 MIT Press reissue with \"orig. publ. 1948\"."
+  },
+  "ifr_worldrobotics": {
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "International Federation of Robotics"
+    ],
+    "title": "World Robotics 2026",
+    "edition_or_version": "2026 edition (Industrial Robots / Service Robots)",
+    "year": 2026,
+    "publisher_or_venue": "IFR Statistical Department, Frankfurt",
+    "identifier": "n/a",
+    "url": "https://ifr.org/ifr-press-releases/five-million-robots-now-operate-in-factories-globally",
+    "checked_on": "2026-11-21",
+    "notes": "IFR press release (seen as search snippet) \"Frankfurt, Sep 24, 2026 - The global operational stock of industrial robots surged 9% to a record 5 million units in 2025. This was driven by an 11% jump in annual installations: Factories worldwide installed more than 600,000 new units over the year.\" Executive Summary WR 2026 (https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf, search snippet): \"603,307 robots installed in 2025\"; \"The global operational stock of industrial robots grew by 9% to 5,079,078 units in 2025\"; China \"354,226 units (+20%)\". DISCREPANCY: CSV year 2025; latest edition is World Robotics 2026 (published Sep 24, 2026)."
+  },
+  "hartley2004mvg": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Richard Hartley",
+      "Andrew Zisserman"
+    ],
+    "title": "Multiple View Geometry in Computer Vision",
+    "edition_or_version": "2nd ed.",
+    "year": 2004,
+    "publisher_or_venue": "Cambridge University Press",
+    "identifier": "ISBN 9780521540513; online ISBN 9780511811685; DOI 10.1017/CBO9780511811685",
+    "url": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A",
+    "checked_on": "2026-11-21",
+    "notes": "Cambridge Core: print publication 25 March 2004; online publication 25 January 2011."
+  },
+  "lecun2022path": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Yann LeCun"
+    ],
+    "title": "A Path Towards Autonomous Machine Intelligence",
+    "edition_or_version": "Version 0.9.2, 2022-06-27",
+    "year": 2022,
+    "publisher_or_venue": "OpenReview (position paper)",
+    "identifier": "OpenReview id BZ5a1r-kVsf",
+    "url": "https://openreview.net/forum?id=BZ5a1r-kVsf",
+    "checked_on": "2026-11-21",
+    "notes": "Search-result title of https://openreview.net/pdf?id=BZ5a1r-kVsf: \"A Path Towards Autonomous Machine Intelligence Version 0.9.2, 2022-06-27\". Direct fetch of OpenReview was blocked (browser-verification challenge / HTTP 403), so forum metadata (posting date) not read directly."
+  },
+  "deepmind2025genie3": {
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Google DeepMind"
+    ],
+    "title": "Genie 3: A new frontier for world models",
+    "edition_or_version": "blog post",
+    "year": 2025,
+    "publisher_or_venue": "Google DeepMind Blog",
+    "identifier": "URL",
+    "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+    "checked_on": "2026-11-21",
+    "notes": "Dated August 5, 2025 (search snippet of the page). \"Today we are announcing Genie 3, a general purpose world model that can generate an unprecedented diversity of interactive environments.\"; \"Genie 3 is our first world model to allow interaction in real-time\"; announced \"as a limited research preview\". Individual authors not recorded; cite as Google DeepMind."
+  },
+  "brooks2024sora": {
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "Tim Brooks",
+      "Bill Peebles",
+      "Connor Holmes",
+      "Will DePue",
+      "Yufei Guo",
+      "Li Jing",
+      "David Schnurr",
+      "Joe Taylor",
+      "Troy Luhman",
+      "Eric Luhman",
+      "Clarence Ng",
+      "Ricky Wang",
+      "Aditya Ramesh"
+    ],
+    "title": "Video generation models as world simulators",
+    "edition_or_version": "technical report",
+    "year": 2024,
+    "publisher_or_venue": "OpenAI",
+    "identifier": "URL",
+    "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+    "checked_on": "2026-11-21",
+    "notes": "Page date 2024-02-15 (search metadata); authors listed on the page. OpenAI's own BibTeX (https://openai.com/bibtex/videoworldsimulators2024.bib): @article{videoworldsimulators2024, title={Video generation models as world simulators}, author={Tim Brooks and ... Aditya Ramesh}, year={2024}, url={https://openai.com/research/video-generation-models-as-world-simulators}}."
+  },
+  "pomerleau1989alvinn": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Dean A. Pomerleau"
+    ],
+    "title": "ALVINN: An Autonomous Land Vehicle in a Neural Network",
+    "edition_or_version": "NIPS 1",
+    "year": 1988,
+    "publisher_or_venue": "Advances in Neural Information Processing Systems 1 (NIPS 1988), D. Touretzky, Ed., Morgan-Kaufmann",
+    "identifier": "NeurIPS proceedings vol. 1",
+    "url": "https://proceedings.neurips.cc/paper/1988/hash/812b4ba287f5ee0bc9d43bbf5bbe87fb-Abstract.html",
+    "checked_on": "2026-11-21",
+    "notes": "NeurIPS page labels \"Advances in Neural Information Processing Systems 1 (NIPS 1988)\"; its BibTeX gives year 1988, volume 1, editor D. Touretzky, publisher Morgan-Kaufmann, pages empty. DISCREPANCY: CSV year 1989 -> official proceedings site says 1988. Page numbers not confirmed."
+  },
+  "ng2000irl": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Andrew Y. Ng",
+      "Stuart Russell"
+    ],
+    "title": "Algorithms for Inverse Reinforcement Learning",
+    "edition_or_version": "ICML 2000",
+    "year": 2000,
+    "publisher_or_venue": "Proc. 17th Int. Conf. on Machine Learning (ICML 2000)",
+    "identifier": "pp. 663-670 (per dblp)",
+    "url": "https://ai.stanford.edu/~ang/papers/icml00-irl.pdf",
+    "checked_on": "2026-11-21",
+    "notes": "dblp record (search snippet of https://dblp.org/rec/conf/icml/NgR00): \"Andrew Y. Ng, Stuart Russell: Algorithms for Inverse Reinforcement Learning. ICML 2000: 663-670\". dblp could not be fetched directly (bot challenge). Author-hosted PDF at URL. Publisher of the proceedings not confirmed on a fetched page."
+  },
+  "sutton1999pg": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Richard S. Sutton",
+      "David McAllester",
+      "Satinder Singh",
+      "Yishay Mansour"
+    ],
+    "title": "Policy Gradient Methods for Reinforcement Learning with Function Approximation",
+    "edition_or_version": "NIPS 12",
+    "year": 1999,
+    "publisher_or_venue": "Advances in Neural Information Processing Systems 12, S. Solla, T. Leen, K. Müller, Eds., MIT Press",
+    "identifier": "NeurIPS proceedings vol. 12",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html",
+    "checked_on": "2026-11-21",
+    "notes": "NeurIPS BibTeX: volume 12, year 1999, publisher MIT Press, editors S. Solla, T. Leen, K. Müller; pages field empty -> page numbers NOT confirmed."
+  },
+  "altman1999cmdp": {
+    "status": "needs-check",
+    "type": "book",
+    "authors": [
+      "Eitan Altman"
+    ],
+    "title": "Constrained Markov Decision Processes",
+    "edition_or_version": "1st ed. (Stochastic Modeling series)",
+    "year": 1999,
+    "publisher_or_venue": "Routledge (current publisher); original 1999 publisher not confirmed on an official page",
+    "identifier": "ISBN 9780849303821; eBook DOI 10.1201/9781315140223",
+    "url": "https://www.routledge.com/Constrained-Markov-Decision-Processes/Altman/p/book/9780849303821",
+    "checked_on": "2026-11-21",
+    "notes": "Routledge page: ISBN 9780849303821, 1st edition, Stochastic Modeling series. Crossref DOI 10.1201/9781315140223 is the Routledge eBook dated 2021-12-13. The 1999 date (March 30, 1999) was seen only on Amazon; the original publisher (commonly Chapman & Hall/CRC) was not confirmed on an authoritative page."
+  },
+  "lynch2017modern": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Kevin M. Lynch",
+      "Frank C. Park"
+    ],
+    "title": "Modern Robotics: Mechanics, Planning, and Control",
+    "edition_or_version": "1st ed.",
+    "year": 2017,
+    "publisher_or_venue": "Cambridge University Press",
+    "identifier": "ISBN 9781107156302 (hbk); DOI 10.1017/9781316661239",
+    "url": "https://www.cambridge.org/cn/universitypress/subjects/computer-science/computer-graphics-image-processing-and-robotics/modern-robotics-mechanics-planning-and-control?format=HB&isbn=9781107156302",
+    "checked_on": "2026-11-21",
+    "notes": "Cambridge page: hardback 2017. Crossref: issued 2017-05-25, DOI 10.1017/9781316661239. DISCREPANCY (minor): CSV title lacks punctuation -> \"Mechanics, Planning, and Control\"."
+  },
+  "siciliano2009robotics": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Bruno Siciliano",
+      "Lorenzo Sciavicco",
+      "Luigi Villani",
+      "Giuseppe Oriolo"
+    ],
+    "title": "Robotics: Modelling, Planning and Control",
+    "edition_or_version": "1st ed. (Advanced Textbooks in Control and Signal Processing)",
+    "year": 2009,
+    "publisher_or_venue": "Springer, London",
+    "identifier": "ISBN 9781846286414 (print), 9781846286421 (online); DOI 10.1007/978-1-84628-642-1",
+    "url": "https://link.springer.com/book/10.1007/978-1-84628-642-1",
+    "checked_on": "2026-11-21",
+    "notes": "Metadata from Crossref for DOI 10.1007/978-1-84628-642-1 (Springer London, 2009). Springer page returned HTTP 406 to the fetcher. DISCREPANCY (minor): CSV title lacks comma after \"Modelling\"."
+  },
+  "astrom2021feedback": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Karl Johan Åström",
+      "Richard M. Murray"
+    ],
+    "title": "Feedback Systems: An Introduction for Scientists and Engineers",
+    "edition_or_version": "2nd ed.",
+    "year": 2021,
+    "publisher_or_venue": "Princeton University Press",
+    "identifier": "ISBN 9780691193984",
+    "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems",
+    "checked_on": "2026-11-21",
+    "notes": "Princeton UP page: second edition, Feb 2, 2021, 528 pp. CSV first author 'Astrom' -> 'Åström'."
+  },
+  "rawlings2017mpc": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "James B. Rawlings",
+      "David Q. Mayne",
+      "Moritz M. Diehl"
+    ],
+    "title": "Model Predictive Control: Theory, Computation, and Design",
+    "edition_or_version": "2nd ed.",
+    "year": 2017,
+    "publisher_or_venue": "Nob Hill Publishing",
+    "identifier": "ISBN 978-0-9759377-3-0",
+    "url": "https://nobhillpublishing.com/mpc/index-mpc.html",
+    "checked_on": "2026-11-21",
+    "notes": "Publisher page: \"Second edition, 2017 ... Hardcover, ISBN 978-0-9759377-3-0\". Title punctuation as commonly given; author middle initials not re-checked on the page."
+  },
+  "lavalle2006planning": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Steven M. LaValle"
+    ],
+    "title": "Planning Algorithms",
+    "edition_or_version": "1st ed.",
+    "year": 2006,
+    "publisher_or_venue": "Cambridge University Press",
+    "identifier": "ISBN 9780521862059; DOI 10.1017/CBO9780511546877",
+    "url": "https://www.cambridge.org/core/books/planning-algorithms/FC9CC7E67E851E40E3E45D6FE328B768",
+    "checked_on": "2026-11-21",
+    "notes": "Cambridge Core: print publication 29 May 2006."
+  },
+  "omg_dds": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "Object Management Group"
+    ],
+    "title": "Data Distribution Service (DDS), Version 1.4",
+    "edition_or_version": "1.4 (formal)",
+    "year": 2015,
+    "publisher_or_venue": "Object Management Group (OMG)",
+    "identifier": "https://www.omg.org/spec/DDS/1.4/",
+    "url": "https://www.omg.org/spec/DDS/1.4/About-DDS",
+    "checked_on": "2026-11-21",
+    "notes": "OMG page: version 1.4, status \"formal\", publication date March 2015. PDF: https://www.omg.org/spec/DDS/1.4/PDF. OMG document number not recorded."
+  },
+  "sculley2015debt": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "D. Sculley",
+      "Gary Holt",
+      "Daniel Golovin",
+      "Eugene Davydov",
+      "Todd Phillips",
+      "Dietmar Ebner",
+      "Vinay Chaudhary",
+      "Michael Young",
+      "Jean-François Crespo",
+      "Dan Dennison"
+    ],
+    "title": "Hidden Technical Debt in Machine Learning Systems",
+    "edition_or_version": "NIPS 28",
+    "year": 2015,
+    "publisher_or_venue": "Advances in Neural Information Processing Systems 28, Curran Associates",
+    "identifier": "NeurIPS proceedings vol. 28",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+    "checked_on": "2026-11-21",
+    "notes": "NeurIPS BibTeX: volume 28, 2015, Curran Associates; pages field empty -> pages not confirmed."
+  },
+  "coumans_pybullet": {
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Erwin Coumans",
+      "Yunfei Bai"
+    ],
+    "title": "PyBullet, a Python module for physics simulation for games, robotics and machine learning",
+    "edition_or_version": "n/a",
+    "year": "2016-2021",
+    "publisher_or_venue": "http://pybullet.org",
+    "identifier": "URL",
+    "url": "http://pybullet.org",
+    "checked_on": "2026-11-21",
+    "notes": "Recommended citation in the bullet3 README (https://github.com/bulletphysics/bullet3): \"If you use PyBullet in your research, please cite it like this: @MISC{coumans2021, author = {Erwin Coumans and Yunfei Bai}, title = {PyBullet, a Python module for physics simulation for games, robotics and machine learning}, howpublished = {\\url{http://pybullet.org}}, year = {2016--2021}}\". DISCREPANCY: CSV year 2016 -> project recommends 2016-2021."
+  },
+  "genesis2024": {
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Genesis Authors"
+    ],
+    "title": "Genesis: A Generative and Universal Physics Engine for Robotics and Beyond",
+    "edition_or_version": "software (Dec 2024)",
+    "year": 2024,
+    "publisher_or_venue": "GitHub",
+    "identifier": "URL",
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+    "checked_on": "2026-11-21",
+    "notes": "Citation section of the README (https://github.com/Genesis-Embodied-AI/Genesis) lists: (1) NEW first entry @article genesis2026genesisworld, author \"Genesis AI Team\", \"The Role of Simulation in Scalable Robotics, Genesis World 1.0, and the Path Forward\", journal \"Genesis AI Blog\", May 2026, url https://www.genesis.ai/blog/the-role-of-simulation-in-scalable-robotics-genesis-world-10-and-the-path-forward; (2) @misc Genesis, author \"Genesis Authors\", title as above, month December, year 2024, url https://github.com/Genesis-Embodied-AI/genesis-world. README does not mention any arXiv paper; none found in this check. Project now branded \"Genesis World\" (1.0)."
+  },
+  "iso23247": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 23247-1:2021 Automation systems and integration — Digital twin framework for manufacturing — Part 1: Overview and general principles",
+    "edition_or_version": "Edition 1",
+    "year": 2021,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 23247-1:2021",
+    "url": "https://www.iso.org/standard/75066.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 1, 2021-10, stage 60.60 (published). Scope: \"This document provides an overview and general principles of a digital twin framework for manufacturing\" (https://www.iso.org/standard/75066.html). Only Part 1 checked; other parts of the series not verified."
+  },
+  "aousd_openusd": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "Alliance for OpenUSD (AOUSD)"
+    ],
+    "title": "OpenUSD Core Specification",
+    "edition_or_version": "1.1.0 (latest, 2026-08-13); 1.0 ratified Dec 2025; 1.0.1 (2025-12-12)",
+    "year": 2026,
+    "publisher_or_venue": "Alliance for OpenUSD",
+    "identifier": "spec name + version + stable URL (per repo guidance)",
+    "url": "https://github.com/aousd/specifications-public",
+    "checked_on": "2026-11-21",
+    "notes": "GitHub aousd/specifications-public: Core 1.1.0 released 2026-08-13; Core 1.0.1 released 2025-12-12; license CC BY-ND 4.0; repo recommends citing spec name + version + stable URL. AOUSD blog (https://aousd.org/blog/foundations-of-open-3d-development-introducing-aousd-core-specification-1-0/, Dec 17, 2025, A. Luk and N. Porcino): \"The OpenUSD Core Specification 1.0 is officially ratified.\" AOUSD news 2026-07-21 (search snippet): \"AOUSD begins the ISO certification process for Core Specification 1.1\". Independent coverage: digitalproduction.com (5 Jan 2026). DISCREPANCY: CSV '2025 / OpenUSD' -> a formal versioned Core Specification exists (1.0 Dec 2025; 1.1.0 Aug 2026)."
+  },
+  "fmi_standard": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "Modelica Association"
+    ],
+    "title": "Functional Mock-up Interface Specification",
+    "edition_or_version": "3.0.2",
+    "year": 2024,
+    "publisher_or_venue": "Modelica Association Project FMI",
+    "identifier": "FMI 3.0.2",
+    "url": "https://fmi-standard.org/docs/3.0.2/",
+    "checked_on": "2026-11-21",
+    "notes": "https://fmi-standard.org/: \"maintained as a Modelica Association Project\"; latest version 3.0.2. GitHub releases (modelica/fmi-standard): v3.0 2022-05-10, v3.0.1 2023-07-10, v3.0.2 2024-11-27. DISCREPANCY: CSV 2022 (v3.0) -> current 3.0.2 (2024-11-27)."
+  },
+  "kreps2011kafka": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Jay Kreps",
+      "Neha Narkhede",
+      "Jun Rao"
+    ],
+    "title": "Kafka: a Distributed Messaging System for Log Processing",
+    "edition_or_version": "NetDB'11",
+    "year": 2011,
+    "publisher_or_venue": "NetDB'11 (workshop), Athens, Greece, June 12, 2011, ACM",
+    "identifier": "ACM ISBN 978-1-4503-0652-2",
+    "url": "https://pages.cs.wisc.edu/~akella/CS744/S19/838-CloudPapers/Kafka.pdf",
+    "checked_on": "2026-11-21",
+    "notes": "First page of the PDF: authors Jay Kreps, Neha Narkhede, Jun Rao (LinkedIn Corp.); \"NetDB'11, Jun. 12, 2011, Athens, Greece. Copyright 2011 ACM 978-1-4503-0652-2/11/06\". No DOI seen. URL is a university course mirror (no publisher landing page found)."
+  },
+  "iec62541_opcua": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "IEC"
+    ],
+    "title": "IEC 62541-1:2025 OPC unified architecture - Part 1: Overview and concepts",
+    "edition_or_version": "Edition 1.0",
+    "year": 2025,
+    "publisher_or_venue": "International Electrotechnical Commission",
+    "identifier": "IEC 62541-1:2025; ISBN 9782832708286",
+    "url": "https://webstore.iec.ch/en/publication/81513",
+    "checked_on": "2026-11-21",
+    "notes": "IEC webstore: Edition 1.0, 2025-12-19; \"presents the concepts and overview of the OPC Unified Architecture (OPC UA)\"; \"cancels and replaces IEC TR 62541-1 published in 2020\". DISCREPANCY: CSV 2020 (that was the Technical Report) -> current Part 1 is IEC 62541-1:2025. Other parts have their own years (not checked)."
+  },
+  "oasis_mqtt5": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "Andrew Banks (Ed.)",
+      "Ed Briggs (Ed.)",
+      "Ken Borgendale (Ed.)",
+      "Rahul Gupta (Ed.)"
+    ],
+    "title": "MQTT Version 5.0",
+    "edition_or_version": "OASIS Standard",
+    "year": 2019,
+    "publisher_or_venue": "OASIS",
+    "identifier": "URL",
+    "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html",
+    "checked_on": "2026-11-21",
+    "notes": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html: \"MQTT Version 5.0. OASIS Standard. 07 March 2019\"; editors as listed."
+  },
+  "vda5050": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "VDA",
+      "VDMA"
+    ],
+    "title": "VDA 5050 (interface for the communication between mobile robots / AGVs and a master control)",
+    "edition_or_version": "3.0",
+    "year": 2026,
+    "publisher_or_venue": "Verband der Automobilindustrie (VDA) / VDMA",
+    "identifier": "VDA 5050 v3.0",
+    "url": "https://www.vda.de/en/press/press-releases/2026/260421_PM_VDA_5050_EN",
+    "checked_on": "2026-11-21",
+    "notes": "VDA press release \"Version 3.0 of VDA 5050 released\" (Berlin, April 20, 2026): developed by VDMA and VDA under technical supervision of KIT IFL; published open source on GitHub; described as \"communication interface for mobile robots\". Exact official title wording of v3.0 not confirmed. DISCREPANCY: CSV 2025 with AGV-only title -> latest is v3.0 (April 2026)."
+  },
+  "hl7_fhir": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "HL7 International"
+    ],
+    "title": "HL7 FHIR Release 5",
+    "edition_or_version": "R5 (5.0.0)",
+    "year": 2023,
+    "publisher_or_venue": "Health Level Seven International",
+    "identifier": "FHIR 5.0.0",
+    "url": "https://hl7.org/fhir/directory.html",
+    "checked_on": "2026-11-21",
+    "notes": "Version directory https://hl7.org/fhir/directory.html: R5 5.0.0 dated 2023-03-26, status trial-use, marked current. R4 4.0.1 dated 2019-10-30 = \"First Normative Content\" (normative + trial-use; 4.0.0 published Dec 27, 2018). R6: 6.0.0-ballot5 and 6.0.0-snapshot1 both dated 2026-07-17, status draft (labelled \"FHIR R6 Stable (Sept 2026)\") -> not a published release. CSV 2023 consistent with R5; cite R4 when referring to normative content."
+  },
+  "fhir_r4": {
+    "status": "verified",
+    "type": "spec",
+    "authors": [
+      "HL7 International"
+    ],
+    "title": "HL7 FHIR Release 4",
+    "edition_or_version": "R4 (4.0.1)",
+    "year": 2019,
+    "publisher_or_venue": "Health Level Seven International",
+    "identifier": "FHIR 4.0.1",
+    "url": "https://hl7.org/fhir/directory.html",
+    "checked_on": "2026-11-21",
+    "notes": "Companion. Directory lists 4.0.1 dated 2019-10-30, \"First Normative Content\" (4.0.0 published Dec 27, 2018)."
+  },
+  "dwork2014dp": {
+    "status": "verified",
+    "type": "paper",
+    "authors": [
+      "Cynthia Dwork",
+      "Aaron Roth"
+    ],
+    "title": "The Algorithmic Foundations of Differential Privacy",
+    "edition_or_version": "Foundations and Trends in Theoretical Computer Science, vol. 9, no. 3-4",
+    "year": 2014,
+    "publisher_or_venue": "Foundations and Trends in Theoretical Computer Science",
+    "identifier": "DOI 10.1561/0400000042",
+    "url": "https://doi.org/10.1561/0400000042",
+    "checked_on": "2026-11-21",
+    "notes": "Crossref for DOI 10.1561/0400000042: FnT TCS vol. 9, issue 3-4, pages 211-487 (as recorded in Crossref), published 2014-08-11. Crossref publisher now listed as \"Emerald\" (publisher page returned 403); originally now publishers. Re-check page range if cited."
+  },
+  "leveson2011safer": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Nancy G. Leveson"
+    ],
+    "title": "Engineering a Safer World: Systems Thinking Applied to Safety",
+    "edition_or_version": "1st ed.",
+    "year": 2012,
+    "publisher_or_venue": "MIT Press",
+    "identifier": "ISBN 9780262016629; DOI 10.7551/mitpress/8179.001.0001",
+    "url": "https://mitpress.mit.edu/9780262016629/engineering-a-safer-world/",
+    "checked_on": "2026-11-21",
+    "notes": "MIT Press (search snippet): \"Pub date: January 13, 2012\"; Crossref issued 2012-01-13; open-access DOI 10.7551/mitpress/8179.001.0001. DISCREPANCY: CSV 2011 -> official pub date 2012 (copyright year not checked; many citations use 2011)."
+  },
+  "kelly2004gsn": {
+    "status": "needs-check",
+    "type": "paper",
+    "authors": [
+      "Tim Kelly",
+      "Rob Weaver"
+    ],
+    "title": "The Goal Structuring Notation - A Safety Argument Notation",
+    "edition_or_version": "n/a",
+    "year": 2004,
+    "publisher_or_venue": "Proc. DSN 2004 Workshop on Assurance Cases (per secondary source only)",
+    "identifier": "none found",
+    "url": "",
+    "checked_on": "2026-11-21",
+    "notes": "Only a secondary bibliography (bibbase) gave the venue \"Dependable systems and networks workshop on assurance cases, 2004\". No official proceedings page, DOI or accessible author PDF found (ResearchGate PDF returned 403). Venue, pages and exact title not confirmed."
+  },
+  "iso10218": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 10218-1:2025 Robotics — Safety requirements — Part 1: Industrial robots",
+    "edition_or_version": "Edition 3",
+    "year": 2025,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 10218-1:2025",
+    "url": "https://www.iso.org/standard/73933.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 3, 2025-02, Published. Scope: \"ISO 10218-1 establishes guidelines for the safety requirements specific to industrial robots, addressing them as partly completed machinery.\" (https://www.iso.org/standard/73933.html). Part 2: see iso10218_2."
+  },
+  "iso10218_2": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 10218-2:2025 Robotics — Safety requirements — Part 2: Industrial robot applications and robot cells",
+    "edition_or_version": "Edition 2",
+    "year": 2025,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 10218-2:2025",
+    "url": "https://www.iso.org/standard/73934.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 2, 2025-02, stage 60.60, 223 pp. Scope: \"This document specifies requirements for the integration of industrial robot applications and industrial robot cells.\" Relation to TS 15066: catalog FAQ says it \"complements standards such as ISO/TS 15066\"; the OBP introduction (seen only as a web_search snippet of https://www.iso.org/obp/ui/#!iso:std:73934:en) states \"most of the requirements of ISO/TS 15066 have been incorporated into this document.\" -> 'absorbs TS 15066' is PARTIALLY confirmed ('most of the requirements', into Part 2), while ISO/TS 15066:2016 remains listed as Published."
+  },
+  "iso_ts15066": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO/TS 15066:2016 Robots and robotic devices — Collaborative robots",
+    "edition_or_version": "Edition 1",
+    "year": 2016,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO/TS 15066:2016",
+    "url": "https://www.iso.org/standard/62996.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 1, 2016-02; Published, stage 90.92 (\"To be revised\"); \"last reviewed and confirmed in 2022\". Abstract: \"specifies safety requirements for collaborative industrial robot systems and the work environment, and supplements the requirements and guidance on collaborative industrial robot operation given in ISO 10218-1 and ISO 10218-2.\" See iso10218_2 regarding incorporation of most requirements into ISO 10218-2:2025."
+  },
+  "iso13482": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 13482:2014 Robots and robotic devices — Safety requirements for personal care robots",
+    "edition_or_version": "Edition 1",
+    "year": 2014,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 13482:2014",
+    "url": "https://www.iso.org/standard/53820.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 1, 2014-02, Published; \"Expected to be replaced by ISO 13482 within the coming months\". Abstract: \"specifies requirements and guidelines for the inherently safe design, protective measures, and information for use of personal care robots\". Replacement: see iso13482_ed2."
+  },
+  "iso13482_ed2": {
+    "status": "needs-check",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 13482 Robotics — Safety requirements for service robots",
+    "edition_or_version": "Edition 2 (under publication)",
+    "year": null,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 13482 Ed. 2 (stage 60.00)",
+    "url": "https://www.iso.org/standard/83498.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 2, \"Under publication\" (stage 60.00) as of 2026-11-21; title \"Robotics — Safety requirements for service robots\". Not yet published -> year unknown; re-check before final citation."
+  },
+  "iec61508": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "IEC"
+    ],
+    "title": "IEC 61508-1:2010 Functional safety of electrical/electronic/programmable electronic safety-related systems - Part 1: General requirements",
+    "edition_or_version": "Edition 2.0",
+    "year": 2010,
+    "publisher_or_venue": "International Electrotechnical Commission",
+    "identifier": "IEC 61508-1:2010; ISBN 9782889105243",
+    "url": "https://webstore.iec.ch/en/publication/5515",
+    "checked_on": "2026-11-21",
+    "notes": "IEC webstore: Edition 2.0, 2010-04-30, stability date 2027. \"IEC 61508-1:2010 covers those aspects to be considered when electrical/electronic/programmable electronic (E/E/PE) systems are used to carry out safety functions.\" Only Part 1 checked. Newer related document: IEC TR 61508-3-3:2025 (2025-07-16; search snippet of https://webstore.iec.ch/en/publication/99554)."
+  },
+  "iso26262": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 26262 Road vehicles — Functional safety (series; Part 1: Vocabulary)",
+    "edition_or_version": "Edition 2",
+    "year": 2018,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 26262-1:2018",
+    "url": "https://www.iso.org/standard/68383.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog (Part 1): Edition 2, 2018-12, Published; \"Expected to be replaced by ISO/DIS 26262-1 within the coming months\". Scope: \"This document is intended to be applied to safety-related systems that include one or more electrical and/or electronic (E/E) systems and that are installed in series production road vehicles, excluding mopeds.\" Other parts not checked individually."
+  },
+  "iso21448": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO"
+    ],
+    "title": "ISO 21448:2022 Road vehicles — Safety of the intended functionality",
+    "edition_or_version": "Edition 1",
+    "year": 2022,
+    "publisher_or_venue": "International Organization for Standardization",
+    "identifier": "ISO 21448:2022",
+    "url": "https://www.iso.org/standard/77490.html",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 1, 2022-06, Published. \"This document provides a general argument framework and guidance on measures to ensure the safety of the intended functionality (SOTIF), which is the absence of unreasonable risk due to a hazard caused by functional insufficiencies\"."
+  },
+  "iec62443": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "IEC",
+      "ISA"
+    ],
+    "title": "IEC 62443 Security for industrial automation and control systems (series)",
+    "edition_or_version": "multi-part; parts have different editions/years",
+    "year": null,
+    "publisher_or_venue": "International Electrotechnical Commission / ISA",
+    "identifier": "IEC 62443 series",
+    "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+    "checked_on": "2026-11-21",
+    "notes": "Series has no single year; cite specific parts. ISA list includes ISA-62443-3-3-2013, ANSI/ISA-62443-4-1-2018, ANSI/ISA-62443-4-2-2018, ANSI/ISA-62443-3-2-2020, ANSI/ISA-62443-2-1-2024, ISA-TR62443-2-2-2025. IEC 62443-2-1:2024 Edition 2.0, 2024-08-07, replaces 2010 edition (search snippet of https://webstore.iec.ch/en/publication/62883). DISCREPANCY: CSV 2018 (true only for parts 4-1/4-2)."
+  },
+  "iec62443_2_1": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "IEC"
+    ],
+    "title": "IEC 62443-2-1:2024 (Part 2-1)",
+    "edition_or_version": "Edition 2.0",
+    "year": 2024,
+    "publisher_or_venue": "International Electrotechnical Commission",
+    "identifier": "IEC 62443-2-1:2024",
+    "url": "https://webstore.iec.ch/en/publication/62883",
+    "checked_on": "2026-11-21",
+    "notes": "Companion. Search snippet: Edition 2.0, 2024-08-07, replaces the 2010 edition. Full part title not confirmed verbatim."
+  },
+  "iso42001": {
+    "status": "verified",
+    "type": "standard",
+    "authors": [
+      "ISO",
+      "IEC"
+    ],
+    "title": "ISO/IEC 42001:2023 Information technology — Artificial intelligence — Management system",
+    "edition_or_version": "Edition 1",
+    "year": 2023,
+    "publisher_or_venue": "International Organization for Standardization / International Electrotechnical Commission",
+    "identifier": "ISO/IEC 42001:2023",
+    "url": "https://www.iso.org/standard/42001",
+    "checked_on": "2026-11-21",
+    "notes": "ISO catalog: Edition 1, 2023-12, Published. \"specifies requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within organizations.\""
+  },
+  "eu2024aiact": {
+    "status": "verified",
+    "type": "law",
+    "authors": [
+      "European Parliament",
+      "Council of the European Union"
+    ],
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act)",
+    "edition_or_version": "OJ L, 2024/1689, 12.7.2024; amended by Regulation (EU) 2026/1744",
+    "year": 2024,
+    "publisher_or_venue": "Official Journal of the European Union",
+    "identifier": "CELEX 32024R1689",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024R1689",
+    "checked_on": "2026-11-21",
+    "notes": "EUR-Lex: OJ L 12.7.2024; entry into force 01/08/2024; original application dates 02/02/2025 (Art 113(a)), 02/08/2025 (Art 113(b)), 02/08/2026 (general), 02/08/2027 (Art 113(c)). Page shows \"In force: This act has been changed. Current consolidated version: 27/07/2026\"; modified by 32026R1744 (see eu_ai_act_omnibus). As amended, Art 113(c): Chapter III Sections 1-3 (except Art 6(5)) apply from \"(i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and (ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I\"."
+  },
+  "eu_ai_act_omnibus": {
+    "status": "verified",
+    "type": "law",
+    "authors": [
+      "European Parliament",
+      "Council of the European Union"
+    ],
+    "title": "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+    "edition_or_version": "OJ L 2026/1744, 24.7.2026",
+    "year": 2026,
+    "publisher_or_venue": "Official Journal of the European Union",
+    "identifier": "CELEX 32026R1744; procedure 2025/0359(COD); proposal 52025PC0836",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32026R1744",
+    "checked_on": "2026-11-21",
+    "notes": "ADOPTED; entry into force 27/07/2026. Text (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744): replaces AI Act Art 113(c) -> high-risk obligations from 2 December 2027 (Annex III) and 2 August 2028 (Annex I); new Art 5(1)(ba),(bb), 5(1a), 5(1b) apply from 2 December 2026; \"Articles 102 to 110 shall apply from 27 July 2026\"; new Art 111(4): Art 50(2) compliance for legacy generative systems by 2 December 2026; Annex I Section A point 1 deleted and Section B gains point 21 (Regulation (EU) 2023/1230); Art 3 amends Machinery Regulation Art 8 - delegated acts adding AI health-and-safety requirements \"shall apply by 2 August 2028\"."
+  },
+  "eu2023machinery": {
+    "status": "verified",
+    "type": "law",
+    "authors": [
+      "European Parliament",
+      "Council of the European Union"
+    ],
+    "title": "Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC",
+    "edition_or_version": "OJ L 165, 29.6.2023, pp. 1-102; amended by Regulation (EU) 2026/1744",
+    "year": 2023,
+    "publisher_or_venue": "Official Journal of the European Union",
+    "identifier": "CELEX 32023R1230",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1230",
+    "checked_on": "2026-11-21",
+    "notes": "EUR-Lex: entry into force 19/07/2023; general date of application 20/01/2027 (Art 54); partial application 19/07/2023, 20/01/2024, 20/07/2024, 20/10/2026. Amended by Reg. (EU) 2026/1744 (consolidated version 27/07/2026)."
+  },
+  "br2018lgpd": {
+    "status": "verified",
+    "type": "law",
+    "authors": [
+      "Brasil"
+    ],
+    "title": "Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais (LGPD)",
+    "edition_or_version": "texto compilado (as amended)",
+    "year": 2018,
+    "publisher_or_venue": "Presidência da República",
+    "identifier": "Lei 13.709/2018",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "checked_on": "2026-11-21",
+    "notes": "Planalto page (retrieved via HTTP client): \"LEI Nº 13.709, DE 14 DE AGOSTO DE 2018 ... Dispõe sobre a proteção de dados pessoais e altera a Lei nº 12.965 ... Lei Geral de Proteção de Dados Pessoais (LGPD)\". Regulator: current Art 55-A \"Fica criada a Agência Nacional de Proteção de Dados (ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública ... (Redação dada pela Lei nº 15.452, de 2026)\" (earlier change by MP nº 1.317/2025); Chapter IX heading annotated \"(Redação dada pela Lei nº 15.352, de 2026)\" - both law numbers appear as seen. Formerly \"Autoridade Nacional de Proteção de Dados\" (Lei 14.460/2022). NOTE: ANPD now = Agência Nacional de Proteção de Dados."
+  },
+  "br2023pl2338": {
+    "status": "verified",
+    "type": "law",
+    "authors": [
+      "Senado Federal (autor: Sen. Rodrigo Pacheco)"
+    ],
+    "title": "Projeto de Lei n° 2338, de 2023 (Marco Legal da Inteligência Artificial)",
+    "edition_or_version": "Substitutivo aprovado no Senado (10/12/2024); em tramitação na Câmara",
+    "year": 2023,
+    "publisher_or_venue": "Senado Federal / Câmara dos Deputados",
+    "identifier": "PL 2338/2023",
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+    "checked_on": "2026-11-21",
+    "notes": "Senado (https://www25.senado.leg.br/web/atividade/materias/-/materia/157233): author Sen. Rodrigo Pacheco (PSD/MG), 03/05/2023; Plenário 10/12/2024 \"APROVADO O SUBSTITUTIVO\"; \"REMETIDA À CÂMARA DOS DEPUTADOS\" 17/03/2025; situação \"Tramitação encerrada\". Câmara (checked 2026-11-21): situação \"Aguardando Parecer do(a) Relator(a) na Comissão Especial sobre Inteligência Artificial (PL 2338/23) (PL233823)\"; apresentação 17/03/2025; regime Prioridade (Art. 151, II, RICD); despacho 29/04/2025 to the Comissão Especial; latest entries (13/11/2026) are apensações only. NOT enacted. Câmara ementa: \"Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.\""
+  },
+  "shostack2014threat": {
+    "status": "verified",
+    "type": "book",
+    "authors": [
+      "Adam Shostack"
+    ],
+    "title": "Threat Modeling: Designing for Security",
+    "edition_or_version": "1st ed.",
+    "year": 2014,
+    "publisher_or_venue": "Wiley",
+    "identifier": "ISBN 978-1-118-80999-0",
+    "url": "https://www.wiley.com/en-us/threat-modeling-designing-for-security-p-9781118809990",
+    "checked_on": "2026-11-21",
+    "notes": "Wiley page: February 2014, 624 pp."
+  },
+  "nist80082r3": {
+    "status": "verified",
+    "type": "report",
+    "authors": [
+      "K. Stouffer",
+      "M. Pease",
+      "C. Tang",
+      "T. Zimmerman",
+      "V. Pillitteri",
+      "S. Lightman",
+      "A. Hahn",
+      "S. Saravia",
+      "A. Sherule",
+      "M. Thompson"
+    ],
+    "title": "Guide to Operational Technology (OT) Security",
+    "edition_or_version": "NIST SP 800-82 Rev. 3",
+    "year": 2023,
+    "publisher_or_venue": "National Institute of Standards and Technology",
+    "identifier": "DOI 10.6028/NIST.SP.800-82r3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+    "checked_on": "2026-11-21",
+    "notes": "CSRC: final, September 2023; supersedes Rev. 2 (06/03/2015). Authors Stouffer, Pease, Tang, Zimmerman, Pillitteri, Lightman (NIST); Hahn, Saravia, Sherule, Thompson (MITRE) - initials should be re-checked against the CSRC page. \"Planning Note (09/21/2026): See the initial public draft of Revision 4 ... Public comments are due by November 30, 2026.\" Rev. 3 remains the current final."
+  },
+  "case_kion": {
+    "status": "verified",
+    "type": "case",
+    "authors": [
+      "KION Group",
+      "NVIDIA",
+      "Accenture"
+    ],
+    "title": "KION Teams with NVIDIA and Accenture to Optimize Supply Chains with AI-Powered Robots and Digital Twins",
+    "edition_or_version": "press release (CES 2025)",
+    "year": 2025,
+    "publisher_or_venue": "Accenture Newsroom / KION Group",
+    "identifier": "URL",
+    "url": "https://newsroom.accenture.com/news/2025/kion-teams-with-nvidia-and-accenture-to-optimize-supply-chains-with-ai-powered-robots-and-digital-twins",
+    "checked_on": "2026-11-21",
+    "notes": "Primary: Accenture Newsroom (dated 2025-01-06; same text on KION press page https://www.kiongroup.com/en/Press/Press-Releases/Press-Releases-Detail.html?id=2913765&type=corporate): CES showcase with \"Mega, an NVIDIA Omniverse blueprint for large-scale industrial digital twins\"; \"Using NVIDIA Omniverse and Mega, KION will be able to provide digital twins of warehouses\"; the twin \"assigns tasks like moving goods from buffer zones to storage locations to virtual robots\". NVIDIA blog (https://blogs.nvidia.com/blog/mega-omniverse-blueprint/, 2025-01-07): \"KION and Accenture are embracing the Mega Omniverse Blueprint\". Follow-up KION release (San José, March 16, 2026, GTC 2026): truck \"completes full end-to-end transport missions autonomously in a live warehouse\"; functional-safety certification with NVIDIA Halos in progress; live-warehouse PoC \"planned for later this year\". INDEPENDENT CORROBORATION: none found (all sources are KION/Accenture/NVIDIA; FT.com items are syndicated Business Wire releases). Claims are demos/plans, not independently measured outcomes."
+  },
+  "case_schaeffler": {
+    "status": "verified",
+    "type": "case",
+    "authors": [
+      "Accenture",
+      "Schaeffler"
+    ],
+    "title": "Accenture and Schaeffler Pave the Way for Industrial Humanoid Robots with NVIDIA and Microsoft Technologies",
+    "edition_or_version": "press release (Hannover Messe 2025)",
+    "year": 2025,
+    "publisher_or_venue": "Accenture Newsroom (Business Wire)",
+    "identifier": "URL",
+    "url": "https://newsroom.accenture.com/news/2025/accenture-and-schaeffler-pave-the-way-for-industrial-humanoid-robots-with-nvidia-and-microsoft-technologies",
+    "checked_on": "2026-11-21",
+    "notes": "Dated 2025-03-31/2025-04-01. Hannover Messe 2025 showcase; PoC with \"Agility Robotics' Digit performing material handling, such as tote handling and transport to kitting and commissioning areas\" in \"a digital twin of a Schaeffler facility\"; Sanctuary AI's Phoenix \"learns real-world tasks in Omniverse by observing simulations\" (release discloses \"Accenture made a strategic investment in Sanctuary AI in March 2024\"); simulated KPI data fed into Microsoft Fabric. Quotes from Andreas Schick (Schaeffler COO) and Patrick Vollmer (Accenture). Syndicated on FT.com (Business Wire). INDEPENDENT CORROBORATION: none found. Nature: simulation/PoC showcase, not production deployment. CSV lists 'Schaeffler' as author; issuer is Accenture (joint)."
+  },
+  "case_belden": {
+    "status": "verified",
+    "type": "case",
+    "authors": [
+      "Belden Inc."
+    ],
+    "title": "Belden Advances Physical AI Safety Systems in Manufacturing With Accenture, NVIDIA Omniverse and Metropolis Libraries",
+    "edition_or_version": "press release",
+    "year": 2025,
+    "publisher_or_venue": "Belden Inc.",
+    "identifier": "URL",
+    "url": "https://www.belden.com/news/belden-advances-physical-ai-safety-systems-in-manufacturing",
+    "checked_on": "2026-11-21",
+    "notes": "St. Louis, October 28, 2025 (also at https://investor.belden.com/news/news-details/2025/Belden-Advances-Physical-AI-Safety-Systems-in-Manufacturing-With-Accenture-NVIDIA-Omniverse-and-Metropolis-Libraries/default.aspx). Claims: virtual safety fence \"developed with Accenture's 'Physical AI Orchestrator,' which uses NVIDIA Omniverse, NVIDIA Metropolis libraries\"; it \"applies computer vision and closed-loop control to monitor worker movements and automatically pause robotic operations when humans enter hazardous zones\"; \"Following the pilot project completed in September, the virtual safety fence solution is now expected to be commercially deployed at an automotive manufacturer for pedestrian safety in warehouse environments later this year.\" No functional-safety certification mentioned in the text seen. INDEPENDENT CORROBORATION: none found."
+  },
+  "case_unilever": {
+    "status": "verified",
+    "type": "case",
+    "authors": [
+      "World Economic Forum",
+      "Hindustan Unilever Limited"
+    ],
+    "title": "Global Lighthouse Network: Unilever Pondicherry (Productivity) and LLPL Gandhidham (Sustainability)",
+    "edition_or_version": "GLN Wave 15",
+    "year": 2026,
+    "publisher_or_venue": "World Economic Forum, Global Lighthouse Network",
+    "identifier": "URL",
+    "url": "https://initiatives.weforum.org/global-lighthouse-network/case-study-details/unilever---pondicherry---productivity/aJYTG00000018LJ4AY",
+    "checked_on": "2026-11-21",
+    "notes": "WEF case-study page (search snippet; \"Year published 15 January 2026\", \"GLN - Wave 15\"): Pondicherry \"adopted digital solutions such as ML-driven process control and changeover optimization as well as AI-powered autonomous trouble-shooting and manpower forecasting\"; \"25% volume growth, 23% defect reduction and a threefold increase in product variants within existing production capacity\". HUL press release (Mumbai, January 15, 2026; https://www.hul.co.in/news/press-releases/2026/two-hul-manufacturing-units-receive-world-economic-forum-lighthouse-recognition/): LLPL Gandhidham (Sustainability Lighthouse) \"leveraged AI, digital twins and Industrial Internet of Things (IIoT)\"; water use -17%, 6.12 billion litres community water saved; earlier HUL lighthouses Dapada (2022), Sonepat (2023), Doom Dooma (2025) -> five HUL sites. Unilever: 11 designations across ten sites globally (https://www.hul.co.in/news/news-search/2026/wef-recognises-business-impact-of-our-supply-chain-tech-investments/). CORROBORATION: WEF is a third-party designator (HUL release: \"designated by an independent panel of experts\"), but metrics are company-reported. DISCREPANCY: CSV 2025 with no site -> the AI/digital-twin designations relevant here are Jan 2026 (Pondicherry: AI/ML productivity; Gandhidham: AI + digital twins); Doom Dooma was 2025 (details not checked). Specify site."
+  },
+  "reuters2023chatgpt": {
+    "status": "needs-check",
+    "type": "web",
+    "authors": [
+      "Krystal Hu"
+    ],
+    "title": "ChatGPT sets record for fastest-growing user base - analyst note",
+    "edition_or_version": "news article",
+    "year": 2023,
+    "publisher_or_venue": "Reuters",
+    "identifier": "canonical reuters.com URL not confirmed",
+    "url": "https://www.nasdaq.com/articles/chatgpt-sets-record-for-fastest-growing-user-base-analyst-note",
+    "checked_on": "2026-11-21",
+    "notes": "Headline/date confirmed via Reuters syndications: Nasdaq \"Feb 1 (Reuters) - ChatGPT, the popular chatbot from OpenAI, is estimated to have reached 100 million monthly active users in January, just two months after launch, making it the fastest-growing consumer application in history, according to a UBS study on Wednesday. The report, citing data from analytics firm Similar Web ...\". Byline \"By Krystal Hu\" seen on WHBL syndication (https://whbl.com/2023/02/01/chatgpt-sets-record-for-fastest-growing-user-base-analyst-note/). Date: February 1, 2023. The canonical URL https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/ returned HTTP 401 to the fetcher -> URL unconfirmed (only reason for needs-check)."
+  },
+  "qi_gibson": {
+    "status": "verified",
+    "type": "web",
+    "authors": [
+      "Quote Investigator"
+    ],
+    "title": "Quote Origin: The Future Has Arrived — It's Just Not Evenly Distributed Yet",
+    "edition_or_version": "web page (posted Jan 24, 2012; updated June 17, 2026)",
+    "year": 2012,
+    "publisher_or_venue": "Quote Investigator",
+    "identifier": "URL",
+    "url": "https://quoteinvestigator.com/2012/01/24/future-has-arrived/",
+    "checked_on": "2026-11-21",
+    "notes": "Posted January 24, 2012 (updated June 17, 2026). Conclusion: earliest evidence for the full saying is a 1992 San Francisco Examiner article by Scott Rosenberg: As William Gibson put it: \"The future has arrived — it's just not evenly distributed yet.\" (found by Fred Shapiro; \"This is the earliest citation known to QI\"). Gibson expressed part of it (\"The future has already happened.\") in the 1990 documentary \"Cyberpunk\"; he used \"the future is already here — it's just not very evenly distributed\" in a 1999 NPR interview; Gibson (via Kevin Kelly) said he does not remember when he first said it. Byline shows \"quoteresearch\" (author URL slug 'garson'); full author name not printed in visible text. DISCREPANCY (minor): page title starts with \"Quote Origin:\"."
+  }
+}
