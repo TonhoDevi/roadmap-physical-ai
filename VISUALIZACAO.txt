@@ -1,0 +1,289 @@
+"""
+ESTRUTURA VISUAL DO PROJETO
+============================
+
+Visualização da hierarquia de aprendizagem e organização
+
+FLUXO DE APRENDIZAGEM
+══════════════════════════════════════════════════════════════════════════
+
+                        SEMANA 01: FUNDAMENTOS
+                                ↓
+        ┌───────────────────────────────────────────┐
+        │                                           │
+        ↓                                           ↓
+   EXERCÍCIOS                            EXPERIMENTO COMPLETO
+   (Conceitos)                           (Aplicação Prática)
+        │                                           │
+        ├─ 00-pytorch-intro.py                 experiments/
+        │   (Intro + NumPy)                    linear-regression/
+        │                                           │
+        ├─ 01-tensor-basics.py                 ├─ train.py
+        │   (Manipulação)                      │   • Preparação dados
+        │                                      │   • Definição modelo
+        ├─ 02-autograd-basics.py ⭐           │   • Treinamento
+        │   (Diferenciação Automática)         │   • Avaliação
+        │   ★ FUNDAMENTAL ★                   │   • Salvamento
+        │                                           │
+        ├─ 03-learning-basics.py               └─ inference.py
+        │   (Loop de Treinamento)                  • Carregamento
+        │                                          • Predições
+        └─ 04-linear-basics.py
+            (Regressão Linear Completa)
+
+                    ~2h 30min                ~30min
+
+
+ESTRUTURA DE DIRETÓRIOS
+══════════════════════════════════════════════════════════════════════════
+
+roadmap-physical-ai/
+│
+├── exercises/
+│   └── week-01/
+│       ├── 00-pytorch-intro.py          (3,383 bytes)
+│       ├── 01-tensor-basics.py          (4,779 bytes)
+│       ├── 02-autograd-basics.py        (5,999 bytes) ⭐
+│       ├── 03-learning-basics.py        (6,268 bytes)
+│       ├── 04-linear-basics.py          (7,187 bytes)
+│       ├── README.py                    (5,114 bytes) [LEIA!]
+│       ├── __init__.py
+│       └── [Exercícios propostos ao final de cada arquivo]
+│
+├── experiments/
+│   └── linear-regression/
+│       ├── train.py                     (8,575 bytes)
+│       ├── inference.py                 (6,474 bytes)
+│       ├── README.py                    (5,127 bytes) [LEIA!]
+│       ├── __init__.py
+│       ├── checkpoints/                 [Será criado ao treinar]
+│       │   ├── model_epoch_1000.pth     [.gitignore - não commit]
+│       │   └── training_metadata.txt    [.gitignore - não commit]
+│       └── results/                     [Será criado ao treinar]
+│           └── [outputs]
+│
+├── DOCUMENTAÇÃO
+│   ├── QUICK_START.md                   [Leia primeiro!]
+│   ├── REORGANIZACAO.md                 [Overview completo]
+│   ├── _validate_setup.py               [Validador]
+│   └── VISUALIZACAO.txt                 [Este arquivo]
+│
+└── [Resto da estrutura original do projeto]
+    ├── acompanhamento/
+    ├── certificados/
+    ├── fases/
+    ├── materiais/
+    ├── physical-ai-study/
+    ├── planos/
+    ├── projetos/
+    └── Tests/ [Arquivos antigos - descontinuado]
+
+
+CONTEÚDO DE CADA ARQUIVO
+══════════════════════════════════════════════════════════════════════════
+
+00-pytorch-intro.py
+  • NumPy arrays vs PyTorch tensors
+  • Shapes (formas)
+  • Operações: soma, multiplicação, produto matricial
+  • Redução (mean, sum, max)
+  • Tempo: ~15 min
+
+01-tensor-basics.py
+  • Criação de tensores
+  • dtype (tipos de dados)
+  • Reshape e flatten
+  • Indexação e slicing
+  • Transformações (transpose, squeeze, unsqueeze)
+  • Tempo: ~20 min
+
+02-autograd-basics.py ⭐⭐⭐
+  • requires_grad e backward()
+  • Computational graph
+  • Funções simples vs complexas
+  • Múltiplas variáveis
+  • torch.no_grad()
+  • Tempo: ~25 min
+  • ★ CONCEITO MAIS IMPORTANTE ★
+  • Leia múltiplas vezes!
+
+03-learning-basics.py
+  • Forward pass
+  • Loss function
+  • Backward pass (gradientes)
+  • Atualização de parâmetros
+  • Learning rate
+  • Comparação manual vs PyTorch
+  • Tempo: ~30 min
+
+04-linear-basics.py
+  • Pipeline completo
+  • nn.Linear, MSELoss, optimizer
+  • Loop de treinamento
+  • Avaliação
+  • Salvamento de modelo
+  • Tempo: ~40 min
+  • [Prototipo do experimento completo]
+
+experiments/linear-regression/train.py
+  • Configuração profissional
+  • Preparação de dados
+  • Modelo
+  • Treinamento com logging
+  • Validação
+  • Salvamento de checkpoints e metadados
+  • Produção-ready
+
+experiments/linear-regression/inference.py
+  • Carregamento de modelo treinado
+  • Modo eval() e torch.no_grad()
+  • Predições em produção
+  • Teste em dados novos
+  • Pronto para deployment
+
+
+CONCEITOS-CHAVE
+══════════════════════════════════════════════════════════════════════════
+
+Hierarquia de Conceitos:
+└─ Tensores (00-pytorch-intro, 01-tensor-basics)
+   └─ Autograd (02-autograd-basics) ⭐⭐⭐
+      └─ Treinamento (03-learning-basics)
+         └─ Modelos Reais (04-linear-basics)
+            └─ Produção (experiments/train.py + inference.py)
+
+Autograd é o coração de tudo! Sem entender Autograd, não há aprendizagem.
+
+
+TEMPO ESTIMADO
+══════════════════════════════════════════════════════════════════════════
+
+Semana 1 - Fundamentos:
+  • 00-pytorch-intro.py     : 15 min
+  • 01-tensor-basics.py     : 20 min
+  • 02-autograd-basics.py   : 25 min (+ revisões)
+  • 03-learning-basics.py   : 30 min
+  • 04-linear-basics.py     : 40 min
+  ─────────────────────────────────
+  Subtotal                  : 2h 30min
+
+  + Experimento:
+  • train.py                : 5 min (criação)
+  • inference.py            : 5 min (criação)
+  ─────────────────────────────────
+  Total                     : ~3h 00min
+
+Próximas semanas:
+  • Revisão + modificações : 2-3h
+  • Domínio total          : ~5-6h
+
+
+FLUXO DE ESTUDO RECOMENDADO
+══════════════════════════════════════════════════════════════════════════
+
+Dia 1 (Conceitos Básicos - 1.5h):
+  □ Leia QUICK_START.md
+  □ Execute 00-pytorch-intro.py
+  □ Estude 00-pytorch-intro.py (leia comentários)
+  □ Modifique e experimente
+  □ Execute 01-tensor-basics.py
+  □ Estude 01-tensor-basics.py
+
+Dia 2 (Autograd - 1.5h):
+  □ Execute 02-autograd-basics.py
+  □ Leia TODO o arquivo 02-autograd-basics.py
+  □ REPITA a execução 2-3 vezes
+  □ Desenhe computational graphs em papel
+  □ Modifique funções e observe gradientes
+
+Dia 3 (Treinamento - 1.5h):
+  □ Execute 03-learning-basics.py
+  □ Estude comparação manual vs PyTorch
+  □ Modifique learning rates (0.001, 0.01, 0.1, 1.0)
+  □ Observe convergência/divergência
+
+Dia 4 (Regressão Linear - 1h):
+  □ Execute 04-linear-basics.py
+  □ Mude dados e retreine
+  □ Estude cada seção do código
+
+Dia 5 (Experimento Profissional - 1h):
+  □ Execute train.py
+  □ Execute inference.py
+  □ Estude estrutura profissional
+  □ Compare com 04-linear-basics.py
+
+Semanas 2+ (Domínio e Prática):
+  □ Repita todos os exercícios
+  □ Modifique dados, Learning rates, epochs
+  □ Implemente variações
+  □ Estude cada linha de código
+
+
+CHECKLIST DE PROGRESSO
+══════════════════════════════════════════════════════════════════════════
+
+Conceitos Compreendidos:
+  □ Tensores e arrays NumPy
+  □ Shapes e reshape
+  □ Autograd e backward()
+  □ Computational graphs
+  □ Loss function
+  □ Gradientes e atualização
+  □ Learning rate e convergência
+  □ Regressão linear
+  □ Treinamento vs Inferência
+
+Habilidades Desenvolvidas:
+  □ Executar scripts Python
+  □ Ler e interpretar código com comentários
+  □ Modificar hiperparâmetros
+  □ Analisar outputs
+  □ Debugar erros
+  □ Entender arquitetura ML
+
+Próximas Fases Preparadas:
+  □ Fase 02 - Visão Computacional (CNNs)
+  □ Fase 03 - ROS2 + C++
+  □ Fase 04 - Simulação
+  □ Fase 05 - Physical AI Completo
+
+
+DICAS FINAIS
+══════════════════════════════════════════════════════════════════════════
+
+✓ EXECUTE SEMPRE - Não apenas leia
+  Programação é um esporte, não um espetáculo!
+
+✓ MODIFIQUE O CÓDIGO - Trial and error
+  Cada mudança é uma oportunidade de aprender
+
+✓ LEIA OS COMENTÁRIOS - Há muito conhecimento embarcado
+  Não ignore a documentação inline
+
+✓ REPITA - Conhecimento por repetição
+  Não execute apenas uma vez
+
+✓ ESTUDE AUTOGRAD - É fundamental
+  Sem Autograd, não há Deep Learning
+
+✓ TESTE TUDO - Validação contínua
+  Execute _validate_setup.py regularmente
+
+✓ CONSULTE RECURSOS - PyTorch docs, Deep Learning book
+  Educação contínua é essencial
+
+
+════════════════════════════════════════════════════════════════════════════
+
+Bem-vindo à jornada do Physical AI!
+
+Próximo passo: Leia QUICK_START.md e execute o primeiro exercício
+
+                              🚀
+
+════════════════════════════════════════════════════════════════════════════
+"""
+
+# Este é um arquivo de documentação
+# Não execute como Python - apenas leia/estude
